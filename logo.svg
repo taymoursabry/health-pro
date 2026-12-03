@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs><linearGradient id="hp-flow" x1="0" y1="0.5" x2="1" y2="0.5"><stop offset="0" stop-color="#2dd4bf"/><stop offset="0.5" stop-color="#fbbf24"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient></defs>
+  <g transform="translate(256 256) scale(1.12) translate(-256 -256)">
+  <path d="M256 256 C 210 170, 104 172, 104 256 C 104 340, 210 342, 256 256 C 302 170, 408 172, 408 256 C 408 340, 302 342, 256 256 Z" fill="none" stroke="url(#hp-flow)" stroke-width="44" stroke-linecap="round"/>
+  <circle cx="104" cy="256" r="16" fill="#000000" stroke="#2dd4bf" stroke-width="8"/>
+  <circle cx="408" cy="256" r="16" fill="#000000" stroke="#2dd4bf" stroke-width="8"/>
+  <circle cx="256" cy="256" r="20" fill="#000000" stroke="#fbbf24" stroke-width="9"/>
+  </g>
+</svg>

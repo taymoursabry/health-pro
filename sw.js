@@ -1,9 +1,9 @@
 /* Keeps the app opening with no signal. Data sync is handled in the app itself. */
-const CACHE = "health-pro-v5";
+const CACHE = "health-pro-v6";
 const BASE = new URL("./", self.location).pathname;
 
 self.addEventListener("install", (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll([BASE, BASE + "index.html", BASE + "manifest.webmanifest", BASE + "icon-192.png"])).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll([BASE, BASE + "index.html", BASE + "manifest.webmanifest", BASE + "icon-192.png", BASE + "logo.svg"])).then(() => self.skipWaiting()));
 });
 
 self.addEventListener("activate", (e) => {
